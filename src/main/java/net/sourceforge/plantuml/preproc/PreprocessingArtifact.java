@@ -54,8 +54,9 @@ public class PreprocessingArtifact implements WarningHandler {
 
 	@Override
 	public void addWarning(Warning warning) {
-		if (warning != null)
+		if (warning != null){
 			this.warnings.add(warning);
+		}
 	}
 
 	@Override
