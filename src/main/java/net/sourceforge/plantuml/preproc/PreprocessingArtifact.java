@@ -43,7 +43,6 @@ import net.sourceforge.plantuml.warning.Warning;
 import net.sourceforge.plantuml.warning.WarningHandler;
 
 ///// Edited by zeroprojects17
-import net.sourceforge.plantuml.option.ConfigurationStore;
 // Edited by zeroprojects17
 
 public class PreprocessingArtifact implements WarningHandler {
